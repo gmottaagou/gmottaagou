@@ -1,6 +1,6 @@
 ## <p align="center"> Hello there 👋</p>
 
-Computer Science undergraduate at CESAR School. \
+Computer Science undergraduate at CESAR School in Recife, Brazil. \
 In my free time, I like listening to music and playing videogames. 
 
 <p>↓  since october of 2025, I've been cataloguing the albums i have listened to on 
