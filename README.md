@@ -1,17 +1,22 @@
-## Hi there 👋
+## Hello there 👋
 
 <!--
 **gmottaagou/gmottaagou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile. -->
+<p align="center">
+  <a href="mailto:guilhermemagouveia@gmail.com ">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/guilherme-motta-21589b425/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 Computer Science undergraduate at CESAR School.
 
-- My Skills:
-  
-[![My Skills](https://skillicons.dev/icons?i=py,arduino,html,css)](https://skillicons.dev)
-  
 - 🌱 I’m currently learning:
-
-[![My Skills](https://skillicons.dev/icons?i=js,cpp)](https://skillicons.dev)
+  
+[![My Skills](https://skillicons.dev/icons?i=py,arduino,html,css,js,c,cpp)](https://skillicons.dev)
+  
 
 - 🔭 I’m currently working on:
   
